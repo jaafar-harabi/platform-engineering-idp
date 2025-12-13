@@ -1,0 +1,13 @@
+apiVersion: security.istio.io/v1beta1
+kind: AuthorizationPolicy
+metadata:
+  name: api-allow-health
+  namespace: apps
+spec:
+  selector:
+    matchLabels:
+      app: api
+  rules:
+    - to:
+        - operation:
+            paths: ["/healthz"]
