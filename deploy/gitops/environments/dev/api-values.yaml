@@ -1,0 +1,5 @@
+image:
+  repository: ghcr.io/jaafar-harabi/platform-engineering-idp-api
+  tag: "replace-me"
+ingress:
+  enabled: false
